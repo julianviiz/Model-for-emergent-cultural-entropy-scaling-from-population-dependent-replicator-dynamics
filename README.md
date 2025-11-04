@@ -1,0 +1,1 @@
+# Model-for-emergent-cultural-entropy-scaling-from-population-dependent-replicator-dynamics
